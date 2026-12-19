@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-lang="ar">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>تواصل — محي الدين محمد</title>
+<meta name="description" content="Contact details for Mohyeldeen Mohammad, Cairo.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Cormorant+Garamond:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+</head>
+<body class="dir-e">
+<div class="page">
+
+  <header class="masthead">
+    <a class="mark" href="index.html"><span class="ar">محي الدين محمد</span><span class="en">Mohyeldeen Mohammad</span></a>
+    <nav class="nav"><a href="index.html"><span class="ar">البطاقة</span><span class="en">The sheet</span></a><a href="experience.html"><span class="ar">الخبرة</span><span class="en">Experience</span></a><a href="capabilities.html"><span class="ar">القدرات</span><span class="en">Capabilities</span></a><a href="contact.html" class="on"><span class="ar">تواصل</span><span class="en">Contact</span></a><a class="cv" href="cv.pdf" target="_blank" rel="noopener"><span class="ar">السيرة PDF</span><span class="en">CV (PDF)</span></a></nav>
+    <button class="lang" type="button" aria-label="Language">EN</button>
+  </header>
+
+<section class="sheet-head"><div class="seal" aria-hidden="true"><span>م&nbsp;م</span></div><h1><span class="ar">تواصل</span><span class="en">Contact</span></h1><span class="en">CONTACT</span><p class="intro"><span class="ar">للتوريد والتوريد الاستراتيجي وشراء زيوت المحركات — القاهرة.</span><span class="en">Procurement, strategic sourcing and engine-oil purchasing — Cairo.</span></p></section><section class="block"><div class="contact-grid"><div><p class="big"><span class="ar">محي الدين محمد</span><span class="en">Mohyeldeen Mohammad</span></p><p class="notes" style="margin-top:18px"><span class="ar">أعمل بالعربية والإنجليزية والفرنسية.</span><span class="en">I work in Arabic, English and French.</span></p><p style="margin-top:26px"><a class="cv" href="cv.pdf" target="_blank" rel="noopener" style="display:inline-block;border:1px solid rgba(18,35,59,.35);padding:9px 16px;font-size:13px"><span class="ar">تحميل السيرة الذاتية (PDF)</span><span class="en">Download the CV (PDF)</span></a></p></div><div class="contact-list"><dl><dt><span class="ar">البريد</span><span class="en">Email</span></dt><dd><a href="mailto:mohyeldeenmohammad77@gmail.com" dir="ltr">mohyeldeenmohammad77@gmail.com</a></dd><dt><span class="ar">الهاتف</span><span class="en">Phone</span></dt><dd><a href="tel:+201032293770" dir="ltr">+20 10 3229 3770</a></dd><dt><span class="ar">لينكدإن</span><span class="en">LinkedIn</span></dt><dd><a href="https://linkedin.com/in/mohyeldeen-mohammad-2a90b11a7" dir="ltr">linkedin.com/in/mohyeldeen-mohammad-2a90b11a7</a></dd><dt><span class="ar">المقر</span><span class="en">Based in</span></dt><dd><span class="ar">القاهرة، مصر</span><span class="en">Cairo, Egypt</span></dd></dl></div></div></section><section class="block"><div class="sec-head"><span class="sec-title"><span class="ar">اللغات</span><span class="en">Languages</span></span><span class="sec-en">LANGUAGES</span></div><ul class="notes"><li><span class="ar">العربية: اللغة الأم. الفرنسية والإنجليزية: جيد جدًا.</span><span class="en">Arabic: native. French and English: very good.</span></li><li><span class="ar">المقر: القاهرة، مصر. ساعات العمل بتوقيت القاهرة (EET).</span><span class="en">Based in Cairo, Egypt. Working hours on Cairo time (EET).</span></li></ul></section>
+
+  <footer class="colophon"><p><span class="ar">محي الدين محمد · سيرة مهنية · القاهرة 2026</span><span class="en">Mohyeldeen Mohammad · Curriculum Vitae · Cairo 2026</span></p></footer>
+</div>
+<script>
+(function(){
+  var h=document.documentElement, b=document.querySelector('.lang');
+  function setLang(l){
+    var en = l==='en';
+    h.setAttribute('data-lang', en?'en':'ar');
+    h.setAttribute('dir', en?'ltr':'rtl');
+    h.setAttribute('lang', en?'en':'ar');
+    b.textContent = en ? '\u0639' : 'EN';
+  }
+  var saved=null; try{ saved=localStorage.getItem('mm-lang'); }catch(e){}
+  if(saved==='en'){ setLang('en'); }
+  b.addEventListener('click', function(){
+    var toEn = h.getAttribute('data-lang') !== 'en';
+    setLang(toEn?'en':'ar');
+    try{ localStorage.setItem('mm-lang', toEn?'en':'ar'); }catch(e){}
+  });
+})();
+</script>
+</body>
+</html>
